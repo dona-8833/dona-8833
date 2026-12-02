@@ -1,20 +1,21 @@
-## Hi, I'm Akintola Abdulsamad (dona-8833)
+<h1 align="center">Hi there, I'm Akintola Abdulsamad</h1>
 
-I build practical, everyday software — small full-stack tools, calculators, and backend utilities — using JavaScript, Python, CSS, and TypeScript. I like turning simple problems into clean, working projects end to end.
+<h3 align="center">Software Engineer</h3>
 
-### Featured projects
+## About Me
 
-- **[house-of-tribe](https://github.com/dona-8833/house-of-tribe)** — JavaScript project focused on building out a working front-end/application experience.
-- **[fastapiv2](https://github.com/dona-8833/fastapiv2)** — A Python API project built with FastAPI, showing backend service design.
-- **[bill-splitter](https://github.com/dona-8833/bill-splitter)** — A Python tool for splitting bills/costs between people.
-- **[grade-calculator](https://github.com/dona-8833/grade-calculator)** — A JavaScript calculator for computing grades.
+I build web applications and AI-powered products, with experience in React, JavaScript, and TypeScript, and a growing focus on Python, FastAPI, database engineering, and AI integration.
 
-Other projects include **temperature-tracker** (JavaScript), **user-sanitizer** (Python), and **talent-order** (Python) — covering data tracking, input cleaning/validation, and ordering/sorting logic.
+## Connect with me
 
-### Tech stack
+<p align="left">
+  <a href="https://www.linkedin.com/in/akintola-abdulsamad-128205344/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://donadev.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10B981?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:akintolaabdulsamad2@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-`JavaScript` · `Python` · `TypeScript` · `CSS`
+## Tech Stack
 
-### Get in touch
-
-Feel free to check out my repositories or reach out via GitHub — always open to discussing projects or opportunities.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,js,ts,python,html,css,react,tailwind,postgres,firebase,git,github,vscode,vite,postman&perline=10" alt="Tech stack" />
+</p>
