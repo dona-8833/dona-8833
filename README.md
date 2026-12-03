@@ -4,7 +4,7 @@
 
 ## About Me
 
-I build web applications and AI-powered products, with experience in React, JavaScript, and TypeScript, and a growing focus on Python, FastAPI, database engineering, and AI integration.
+I build web applications and AI-powered products, with experience in React, JavaScript, and TypeScript, and a growing focus on Python, FastAPI, Express, database engineering, and AI integration.
 
 ## Connect with me
 
@@ -17,5 +17,5 @@ I build web applications and AI-powered products, with experience in React, Java
 ## Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,js,ts,python,html,css,react,tailwind,postgres,firebase,git,github,vscode,vite,postman&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=figma,js,ts,python,html,css,react,tailwind,postgres,firebase,git,github,vscode,vite,postman,express,linux&perline=10" alt="Tech stack" />
 </p>
